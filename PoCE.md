@@ -47,3 +47,5 @@ node sync
 ## 商業包裝
 
 ## Braining Storm
+- V chain: VET 產生 VTHO 利息
+- POSEIDON NETWORK: 功能幣 QQQ, 權益證明幣PSD
