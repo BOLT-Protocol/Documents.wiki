@@ -15,7 +15,8 @@
 - 每個 stage 具有每條鏈與 ipfs 各一名 attacher 與 3 名 auditor
 - auditor 根據錢包地址需稽核 1/3 交易內容
 - 絕對不能 attach 錯誤的交易資料
-- attacher KYC
+- attacher KYC 並記錄可信任的 attacher 於 Ethereum
+- pre Attach -> 打包至 IPFS -> attach 至 Ethereum 以外的區塊鏈 -> attach 包含 IPFS 與其他區塊鏈 attach 資訊至 Ethereum
 
 ## 獎勵機制
 - 打包上鏈即挖礦（目前合約僅支援單一錢包 attach）
