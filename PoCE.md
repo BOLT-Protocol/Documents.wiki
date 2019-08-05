@@ -15,6 +15,7 @@
 - 每個 stage 具有每條鏈與 ipfs 各一名 attacher 與 3 名 auditor
 - auditor 根據錢包地址需稽核 1/3 交易內容
 - 絕對不能 attach 錯誤的交易資料
+- attacher KYC
 
 ## 獎勵機制
 - 打包上鏈即挖礦（目前合約僅支援單一錢包 attach）
