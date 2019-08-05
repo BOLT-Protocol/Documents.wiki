@@ -3,10 +3,11 @@
 ## BCN
 - 發行終了 20 年
 - Total 1,000,000,000 BCN = 0.05 USD
-- 每個 stage 獎勵數量
+- 每個 stage 獎勵數量 
+- ERC20
 
 ## stage 打包與 attach 管控
-- block scaner
+- block scanner
 - 每隔 24 小時需進行一次 attach
 - challenge module 接收到 attach 資訊時需進行 attach 資訊驗證
 - 每個 stage 具有每條鏈與 ipfs 各一名 attacher 與 3 名 auditor
