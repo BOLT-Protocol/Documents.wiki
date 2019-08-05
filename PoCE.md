@@ -5,6 +5,7 @@
 - Total 1,000,000,000 BCN = 0.05 USD
 - 每個 stage 獎勵數量 
 - ERC20
+- 可原生支援兌換 ETH
 
 ## stage 打包與 attach 管控
 - block scanner
