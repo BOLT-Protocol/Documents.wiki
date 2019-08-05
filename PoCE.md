@@ -6,6 +6,7 @@
 - 每個 stage 獎勵數量 
 - ERC20
 - 可原生支援兌換 ETH
+- IEO 資金 10% 作為護盤基金 
 
 ## stage 打包與 attach 管控
 - block scanner
